@@ -8,5 +8,5 @@ Few features to start with:
 ## Server side features
 1. Two player games
 2. Server Side validations.
- 2.a. Player level validations.
- 2.b. Game level validations.
+  1. Player level validations.
+  2. Game level validations.
